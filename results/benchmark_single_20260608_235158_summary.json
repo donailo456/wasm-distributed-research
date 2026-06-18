@@ -1,0 +1,9 @@
+{
+  "timestamp": "2026-06-08T23:51:58.605758",
+  "total_benchmarks": 4,
+  "successful": 0,
+  "failed": 4,
+  "by_task": {},
+  "by_runtime": {},
+  "comparisons": {}
+}

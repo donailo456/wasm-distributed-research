@@ -1,0 +1,29 @@
+# Базовые зависимости
+numpy>=1.24.0
+pandas>=2.0.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+jupyter>=1.0.0
+scipy>=1.10.0
+
+# WASM runtimes
+wasmtime>=12.0.0
+wasmer>=1.1.0
+wasmer-compiler-cranelift>=1.1.0
+
+# Распределённые вычисления
+# ray>=2.6.0  # Опционально
+# dask>=2023.6.0  # Опционально
+
+# Утилиты
+tqdm>=4.65.0
+psutil>=5.9.0
+pyyaml>=6.0
+click>=8.1.0
+
+# Мониторинг ресурсов
+memory-profiler>=0.61.0
+line-profiler>=4.1.0
+
+# Для работы с данными
+tabulate>=0.9.0

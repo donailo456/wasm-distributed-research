@@ -1,0 +1,5 @@
+benchmark_id,task_name,runtime,data_size,timestamp,cold_start_ms,warm_start_ms,execution_time_ms,data_transfer_time_ms,total_time_ms,memory_before_mb,memory_after_mb,memory_peak_mb,memory_delta_mb,cpu_percent_avg,success,iterations,warmup_iterations
+,sum,python_numpy,1000,2026-06-08T23:51:58.604927,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False,1,0
+,sum,python_numpy,10000,2026-06-08T23:51:58.605060,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False,1,0
+,mean,python_numpy,1000,2026-06-08T23:51:58.605092,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False,1,0
+,mean,python_numpy,10000,2026-06-08T23:51:58.605203,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False,1,0
